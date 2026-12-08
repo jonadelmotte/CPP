@@ -37,7 +37,7 @@ void    Cat_test()
 
 void    Dog_test()
 {
-    TEST("ANIMAL");
+    TEST("DOG");
 
     Dog test;
 
@@ -50,12 +50,58 @@ void    Dog_test()
     return ;
 }
 
+void    Brain_test()
+{
+    TEST("BRAIN");
+
+    Dog test;
+
+    std::cout << "\n\n";
+
+    Dog smarty = test;
+
+    std::cout << "\n\n";
+
+    return ;
+}
+
+void    Array_test()
+{
+    TEST("ARRAY");
+
+    Animal  *array[10];
+
+    std::cout << "\n\n";
+
+    int i = 0;
+    for (; i < 5 ; i++)
+    {
+        array[i] = new Dog();
+        std::cout << "\n\n";
+    }
+    for (; i < 10 ; i++)
+    {
+        array[i] = new Cat();
+        std::cout << "\n\n";
+    }
+    i--;
+
+    for (; i > -1 ; i--)
+    {
+        std::cout << i << std::endl;
+        delete (array[i]);
+        std::cout << "\n\n";
+    }
+}
+
 
 int main()
 {
     Animal_test();
     Cat_test();
     Dog_test();
+    Brain_test();
+    Array_test();
     return 0;
 }
 

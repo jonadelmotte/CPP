@@ -9,8 +9,7 @@ Dog::Dog() : Animal("Dog")
 
 Dog::Dog(const Dog &Dog) : Animal(Dog.getType())
 {
-    _Brain = new Brain();
-    _Brain = Dog.getBrain();
+    _Brain = new Brain(*Dog._Brain);
     std::cout << "Quite the puppy we have here !\n";
 }
 
@@ -24,6 +23,7 @@ Dog &Dog::operator=(const Dog &src)
 {
     if (this != &src)
     {
+        std::cout << "ici :))))))\n";
         this->setType(src.getType());
         this->_Brain = src.getBrain();
     }
