@@ -7,6 +7,13 @@ Dog::Dog() : Animal("Dog")
     std::cout << "Quite the puppy we have here !\n";
 }
 
+Dog::Dog(const Dog &Dog) : Animal(Dog.getType())
+{
+    _Brain = new Brain();
+    _Brain = Dog.getBrain();
+    std::cout << "Quite the puppy we have here !\n";
+}
+
 Dog::~Dog()
 {
     delete(_Brain);

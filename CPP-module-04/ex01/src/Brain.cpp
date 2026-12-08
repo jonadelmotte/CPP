@@ -6,6 +6,17 @@ Brain::Brain()
     std::cout << "Today, A new Brain was born !!\n";
 }
 
+Brain::Brain(const Brain &Brain)
+{
+    int i = 0;
+    while (!Brain.get_idea(i).empty())
+    {
+        this->set_idea(Brain.get_idea(i));
+            i++;
+    }
+    std::cout << "Today, A new Brain was born !!\n";
+}
+
 Brain::~Brain()
 {
     std::cout << "Today, An old brain has died !!\n";

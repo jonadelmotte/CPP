@@ -7,6 +7,13 @@ Cat::Cat() : Animal("Cat")
     std::cout << "Isn't this baby cat so cute ?\n";
 }
 
+Cat::Cat(const Cat &Cat) : Animal(Cat.getType())
+{
+    _Brain = new Brain();
+    _Brain = Cat.getBrain();
+    std::cout << "Isn't this baby cat so cute ?\n";
+}
+
 Cat::~Cat()
 {
     delete(_Brain);

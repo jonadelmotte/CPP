@@ -37,7 +37,7 @@
 
 // void    Dog_test()
 // {
-//     TEST("ANIMAL");
+//     TEST("DOG");
 
 //     Dog test;
 
@@ -78,22 +78,22 @@
 //     return 0;
 // }
 
-// int main()
-// {
-//     const WrongAnimal* meta = new WrongAnimal();
-//     const Animal* j = new Dog();
-//     const WrongAnimal* i = new WrongCat();
+int main()
+{
+    const WrongAnimal* meta = new WrongAnimal();
+    const Animal* j = new Dog();
+    const WrongAnimal* i = new WrongCat();
 
-//     std::cout << j->getType() << " " << std::endl;
-//     std::cout << i->getType() << " " << std::endl;
+    std::cout << j->getType() << " " << std::endl;
+    std::cout << i->getType() << " " << std::endl;
 
-//     i->makeSound(); //will output the cat sound!
-//     j->makeSound();
-//     meta->makeSound();
+    i->makeSound(); //will output the cat sound!
+    j->makeSound();
+    meta->makeSound();
 
-//     delete(meta);
-//     delete(i);
-//     delete(j);
+    delete(meta);
+    delete(i);
+    delete(j);
 
-//     return 0;
-// }
+    return 0;
+}

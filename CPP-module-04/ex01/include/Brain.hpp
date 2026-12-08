@@ -15,6 +15,7 @@ private:
     std::string ideas[100];
 public:
     Brain();
+    Brain(const Brain &Brian);
     ~Brain();
 
     void        set_idea(const std::string &idea);

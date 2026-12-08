@@ -16,7 +16,7 @@ MateriaSource::MateriaSource(const MateriaSource &src) : IMateriaSource(), spell
 
 MateriaSource::~MateriaSource(){
     // std::cout << "MateriaSource deffault destructor called\n";
-    for (int i = 0; i < 4; i++)
+    for (int i = 0; i < 4; i++) 
     {
         if (spellBook_[i])
             delete spellBook_[i];
