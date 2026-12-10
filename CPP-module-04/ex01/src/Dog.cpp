@@ -23,9 +23,9 @@ Dog &Dog::operator=(const Dog &src)
 {
     if (this != &src)
     {
-        std::cout << "ici :))))))\n";
         this->setType(src.getType());
-        this->_Brain = src.getBrain();
+        delete(_Brain);
+        _Brain = new Brain(*src._Brain);
     }
     return (*this);
 }
